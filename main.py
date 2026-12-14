@@ -1,6 +1,6 @@
 import os
 
-TEXT = "Sorry I'm late: my train was delayed, my phone died, and my shoes chose today to break up with each other."
+TEXT = "Sorry I'm late: the train stalled, my phone died at 3%, and I followed a stranger's umbrella for six blocks because it looked more confident than mine."
 
 
 def main() -> None:
